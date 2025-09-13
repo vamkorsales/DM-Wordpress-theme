@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vamkor Digital – Post</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container row between center">
+        <div class="row center gap-sm brand">
+          <div class="logo">V</div>
+          <a class="site-title" href="index.html">Vamkor</a>
+        </div>
+        <nav class="site-nav" id="siteNav">
+          <a href="index.html#services">Services</a>
+          <a href="blog.html">Blog</a>
+          <a href="index.html#pricing">Pricing</a>
+          <a href="contact.html" class="btn btn-primary pill">Get Free Audit</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container content">
+          <h1>The calm marketer’s guide to attribution</h1>
+          <div class="meta">
+            <span>By Avery Patel</span>
+            <span>•</span>
+            <span>Sep 1, 2025</span>
+            <span>•</span>
+            <span class="chips"><span class="chip">Analytics</span><span class="chip">Measurement</span></span>
+          </div>
+
+          <p><img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=1400&q=80" alt="Data dashboard" /></p>
+
+          <p>Attribution gets noisy fast. Tools promise certainty, but useful models are about <em>decisions</em>, not absolute truth. In this guide, we build a pragmatic approach that reduces chaos and surfaces the signals that matter.</p>
+          <h2>A framework for calm attribution</h2>
+          <p>We start by aligning on goals and constraints—then design a model that answers the questions your team actually asks. The steps:</p>
+          <ol>
+            <li>Define decisions attribution must inform.</li>
+            <li>Map data availability and quality.</li>
+            <li>Choose a simple, explainable model first.</li>
+            <li>Pressure-test with historic scenarios.</li>
+          </ol>
+          <blockquote>Simple models you trust beat complex models you question.</blockquote>
+          <p>With that lens, most teams land on a hybrid of <strong>time-decay</strong> + <strong>position-based</strong>, enhanced with <strong>incrementality tests</strong> for key channels.</p>
+
+          <h2>Dashboards that reduce anxiety</h2>
+          <p>Build a single source of truth that shows trend, efficiency, and contribution—without burying people in noise. A calm dashboard uses:</p>
+          <ul>
+            <li>Clear definitions for every metric</li>
+            <li>Consistent date windows</li>
+            <li>Few charts, each answering a real question</li>
+          </ul>
+
+          <div class="chips"><span class="chip">Attribution</span><span class="chip">Growth</span><span class="chip">Reporting</span></div>
+
+          <section class="section tight">
+            <h3>Comments</h3>
+            <div class="card" style="margin-bottom: .75rem;">
+              <div class="meta"><strong>Jordan</strong><span>•</span><span class="muted">Sep 2</span></div>
+              <p>Love the emphasis on decisions over precision. We cut 4 dashboards after adopting this.</p>
+            </div>
+            <div class="card">
+              <div class="meta"><strong>Riley</strong><span>•</span><span class="muted">Sep 2</span></div>
+              <p>Incrementality testing was a game changer for us on brand search.</p>
+            </div>
+          </section>
+
+          <section class="section tight">
+            <h3>Leave a comment</h3>
+            <form class="form" onsubmit="return false;">
+              <div class="row wrap">
+                <input class="input" type="text" placeholder="Name" aria-label="Name" />
+                <input class="input" type="email" placeholder="Email" aria-label="Email" />
+              </div>
+              <textarea placeholder="Comment" aria-label="Comment"></textarea>
+              <button class="btn btn-primary pill" type="submit">Submit Comment</button>
+            </form>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row between center subfooter">
+          <p class="muted small">© <span id="year"></span> Vamkor. All rights reserved.</p>
+          <div class="row gap-sm muted small">
+            <a href="index.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="post.html">Post</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+

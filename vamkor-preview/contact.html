@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vamkor Digital – Contact</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container row between center">
+        <div class="row center gap-sm brand">
+          <div class="logo">V</div>
+          <a class="site-title" href="index.html">Vamkor</a>
+        </div>
+        <nav class="site-nav" id="siteNav">
+          <a href="index.html#services">Services</a>
+          <a href="blog.html">Blog</a>
+          <a href="index.html#pricing">Pricing</a>
+          <a href="contact.html" class="btn btn-primary pill">Get Free Audit</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container grid two gap-lg v-start">
+          <div>
+            <h1>Let’s talk growth</h1>
+            <p>Tell us about your goals and constraints. We’ll reply within 1 business day.</p>
+            <ul class="list">
+              <li>Email: hello@vamkor.com</li>
+              <li>LinkedIn: /company/vamkor</li>
+            </ul>
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=1200&q=80" alt="Office" style="margin-top:1rem;" />
+          </div>
+          <div>
+            <div class="card">
+              <p class="muted small">Form preview – this is static. Replace with your form tool in production.</p>
+              <form class="form" onsubmit="return false;">
+                <div class="row wrap">
+                  <input class="input" type="text" placeholder="First name" aria-label="First name" />
+                  <input class="input" type="text" placeholder="Last name" aria-label="Last name" />
+                </div>
+                <input class="input" type="email" placeholder="Work email" aria-label="Work email" />
+                <input class="input" type="text" placeholder="Company" aria-label="Company" />
+                <textarea placeholder="Tell us about your goals" aria-label="Message"></textarea>
+                <button class="btn btn-primary pill" type="submit">Send</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section bg-teal-sky">
+        <div class="container center">
+          <h3>Prefer a quick call?</h3>
+          <p>Book a 30-minute strategy session and get a clear 90-day plan.</p>
+          <a class="btn btn-ink pill" href="#">Book Strategy Call</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row between center subfooter">
+          <p class="muted small">© <span id="year"></span> Vamkor. All rights reserved.</p>
+          <div class="row gap-sm muted small">
+            <a href="index.html">Home</a>
+            <a href="blog.html">Blog</a>
+            <a href="post.html">Post</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
